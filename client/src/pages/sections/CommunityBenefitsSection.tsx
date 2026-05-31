@@ -1,5 +1,5 @@
 import React from "react";
-import { Video, Infinity, Users, Award, ShieldCheck } from "lucide-react";
+import { Video, Infinity, Users, Award, ShieldCheck, Rocket } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 export const CommunityBenefitsSection = (): JSX.Element => {
@@ -34,6 +34,12 @@ export const CommunityBenefitsSection = (): JSX.Element => {
       title: "Maven Guarantee",
       description:
         "This course is backed by the Maven Guarantee. Students are eligible for a full refund up until the halfway point of the course.",
+    },
+    {
+      icon: Rocket,
+      title: "GTM for your product",
+      description:
+        "Get hands-on guidance to craft and execute a go-to-market strategy for your AI product — from positioning and messaging to launch planning and traction.",
     },
   ];
 
